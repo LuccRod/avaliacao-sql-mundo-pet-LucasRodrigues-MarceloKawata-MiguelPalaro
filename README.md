@@ -1,1 +1,1 @@
-# avaliacao-sql-mundo-pet-LucasRodrigues-MarceloKawata-MiguelPalaro
+# avaliacao-sql-mundo-pet-LucasR-MarceloK-MiguelP
